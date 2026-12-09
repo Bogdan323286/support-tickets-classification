@@ -5,3 +5,5 @@ __pycache__/
 *.pth
 *.pkl
 .venv/
+.idea/
+.gigaide/
